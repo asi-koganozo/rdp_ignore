@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<package format="3">
+	<name>rdp_ignore</name>
+	<version>1.0.0</version>
+	<description>Rdp Ignore Node</description>
+	<maintainer email="koganozo@fsi.co.jp">koganozo</maintainer>
+	<license>Apache-2.0</license>
+
+	<buildtool_depend>ament_cmake</buildtool_depend>
+	<buildtool_depend>ament_cmake_auto</buildtool_depend>
+
+	<depend>std_msgs</depend>
+	<depend>rdp_msgs<depend>
+	<depend>rclcpp</depend>
+
+	<export>
+		<build_type>ament_cmake</build_type>
+	</export>
+</package>

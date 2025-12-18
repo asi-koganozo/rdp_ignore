@@ -1,0 +1,9 @@
+<launch>
+  <arg name="input_topic" default="/rdp_ignore_dist"/>
+  <arg name="output_topic" default="/out_rdp_ignore"/>
+
+  <node pkg="rdp_ignore" exec="rdp_ignore_node" name="rdp_ignore">
+    <param name="input_topic" value="$(var input_topic)"/>
+    <param name="output_topic" value="$(var output_topic)"/>
+  </node>
+</launch>
